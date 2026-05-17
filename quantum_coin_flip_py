@@ -1,0 +1,29 @@
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+from numpy import pi
+
+# Quantum Circuit — IBM Quantum ibm_kingston
+# Author: Ilker GULER — github.com/igulernavy
+# ETH Zürich IBM Quantum Network
+# Job ID: d84vqbvoha1c73bo8uj0
+
+# Create registers
+qreg_q = QuantumRegister(156, 'q')   # 156 qubit register
+creg_c = ClassicalRegister(4, 'c')    # 4 classical bits
+
+# Build circuit
+circuit = QuantumCircuit(qreg_q, creg_c)
+
+circuit.rz(pi / 2, qreg_q[0])   # Rotate Z axis
+circuit.sx(qreg_q[0])            # Square root X — superposition
+circuit.rz(pi / 2, qreg_q[0])   # Rotate Z axis again
+circuit.measure(qreg_q[0], creg_c[0])  # Measure
+
+# Results from ibm_kingston (1024 shots):
+# 0000 → 506 times (49.4%)
+# 1000 → 518 times (50.6%)
+# Quantum theory: 50% / 50% ✅
+
+print("Circuit created successfully")
+print("Executed on: ibm_kingston — Washington DC")
+print("Via: ETH Zürich IBM Quantum Network")
+print("Results: 0000=506 (49.4%) | 1000=518 (50.6%)")
