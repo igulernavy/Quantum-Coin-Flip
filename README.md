@@ -123,3 +123,21 @@ real IBM Quantum execution.
 ### Circuit Diagram
 
 ![IBM Quantum circuit diagram](circuit_diagram.png)
+
+---
+
+## 🐱 Schrödinger's Cat Connection
+
+This experiment is Schrödinger's cat at the qubit level:
+
+- Before measurement: qubit is simultaneously 0 AND 1
+- After measurement: collapses to 0 OR 1  
+- Outcome: determined by physics, not algorithm
+
+Just as the cat is alive AND dead until the box opens,
+the qubit is 0 AND 1 until measured.
+
+This is why quantum randomness creates truly 
+unbreakable cryptographic keys — the outcome is 
+unpredictable not just in practice, but by the 
+laws of physics.
